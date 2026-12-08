@@ -114,6 +114,15 @@
     "gpx": "./gpx/Sunnybank.gpx",
     "strava": "https://www.strava.com/routes/3534560831480276556",
     "description": "So run out onto Bury New Road, run towards Bury until you go down the hill before turning right onto SunnyBank road, once you pass the library turn right onto Randale Drive then follow that until you reach Parr Lane, turn right and follow that until you meet Bury New Road again turn left and return to base."
+  },
+
+  {
+    "id": "Stumpy",
+    "name": "14 - Stumpy The Reindeet",
+    "distance": 6.58,
+    "gpx": "./gpx/stumpy.gpx",
+    "strava": "https://www.strava.com/routes/3436839321487659458",
+    "description": "Cross over BNR and run down BOR keeping on the left all the way to the shops opposite the end of Nursery Rd. Turn around and come back up towards the motoroway taking the last right just before the motorway onto Kenilworth. Continue along Kenilworth taking the second left onto Tamworth Avenue. Run along all the way to Sandgate and turn right. When you reach Cuckoo Lane turn around an run all the way up Sandgate to the Frigate. Turn Right onto Oak Lane, First Left onto Hazel Rd, first Right onto  Kenmore following it around straight onto Regal Close (ginnel?). Right onto Albert up to Ribble doing both side spurs onto St Michaels Gardens and Albert Drive. Back along Albert past the Meadow taking in a few side roads before returning to the start via Stanway Rd and Thatch Leach Lane"
   }
-  
+
 ]
